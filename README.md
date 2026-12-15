@@ -1,8 +1,9 @@
 # ADAPT-NK Target Screening Pipeline
 
-This repository is used by Richard Suteja as a portfolio. Richard Suteja did
-not own any of the primary data used in this analysis. Concept note is
-available on request.
+This repository serves as a research portfolio for Richard Suteja. The
+primary data analyzed were obtained from a publicly available dataset
+(Netskar et al., 2024) and are not the author's own. The accompanying
+concept note is available upon request.
 
 ## Pipeline Flow
 
