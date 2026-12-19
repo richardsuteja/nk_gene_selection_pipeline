@@ -1,5 +1,5 @@
 # =============================================================================
-#  ADAPT-NK TARGET SCREENING PIPELINE
+#  ADAPTIVE-LIKE NK TARGET SCREENING PIPELINE
 #  Script 05 — Pairwise Gene & Regulon DEA [VALIDATION]
 #
 #  Input : checkpoint/S04_annotation.rds
