@@ -1,5 +1,5 @@
 # =============================================================================
-#  ADAPT-NK TARGET SCREENING PIPELINE
+#  ADAPTIVE-LIKE NK TARGET SCREENING PIPELINE
 #  Script 01 — Gating, Batch Correction & Leiden Clustering
 #
 #  Input : adata_all_nk_after_mapping.h5ad    (from Netskar et al., 2024)
