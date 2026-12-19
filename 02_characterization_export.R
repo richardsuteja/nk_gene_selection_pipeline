@@ -1,5 +1,5 @@
 # =============================================================================
-#  ADAPT-NK TARGET SCREENING PIPELINE
+#  ADAPTIVE-LIKE NK TARGET SCREENING PIPELINE
 #  Script 02 — Cluster Characterization & pySCENIC Export
 #
 #  Input : checkpoint/S01_gating_clustering.rds
