@@ -1,5 +1,5 @@
 # =============================================================================
-#  ADAPT-NK TARGET SCREENING PIPELINE
+#  ADAPTIVE-LIKE NK TARGET SCREENING PIPELINE
 #  Script 06 — GRN Centrality + VIPER Activity Inference + amiRNA Target Ranking
 #
 #  Input : checkpoint/S05_pairwise_DEA.rds
