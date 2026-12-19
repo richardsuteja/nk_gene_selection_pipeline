@@ -1,5 +1,5 @@
 # =============================================================================
-#  ADAPT-NK TARGET SCREENING PIPELINE
+#  ADAPTIVE-LIKE NK TARGET SCREENING PIPELINE
 #  Script 04 — Cluster Annotation
 #
 #  Input : checkpoint/S02_characterization_export.rds
